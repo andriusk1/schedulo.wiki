@@ -9,5 +9,5 @@ Meie tiim koosneb kolmest IT-eriala Tartu Ülikooli tundengitest, kelleks on Sii
 
 # Tööjaotus
 ANDRIUS - Sündmuste planeerija (To-do list), Meie alamleht (About us), Loe mind fail<br>
-ARTHUR- Pea leht(Home page), navigeerimisriba, üleüldine stiil ja kujundus<br>
-SIIM- Märkmete alamleht, Kalkulaator funktsioon, Kalender alamleht, Wiki fail
+ARTHUR - Pea leht(Home page), navigeerimisriba, üleüldine stiil ja kujundus<br>
+SIIM - Märkmete alamleht, Kalkulaator funktsioon, Kalender alamleht, Wiki fail
