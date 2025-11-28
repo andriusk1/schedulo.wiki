@@ -8,6 +8,6 @@ Me lõime Schedulo selleks, et tuua ühte kohta kokku kõik vajalikud tööriist
 Meie tiim koosneb kolmest IT-eriala Tartu Ülikooli tundengitest, kelleks on Siim Ilison, Andrius Krišciunas ja Arthur Berik. Antud veebilehe projekt on loodud Sissejuhatus erialasse aine raames.
 
 # Tööjaotus
-Andrius - Sündmuste planeerija (To-do list), Meie alamleht (About us), Loe mind fail
-Arthur - Pea leht(Home page), navigeerimisriba, üleüldine stiil ja kujundus
-Siim - Märkmete alamleht, Kalkulaator funktsioon, Kalender alamleht, Wiki fail
+ANDRIUS - Sündmuste planeerija (To-do list), Meie alamleht (About us), Loe mind fail<br>
+ARTHUR- Pea leht(Home page), navigeerimisriba, üleüldine stiil ja kujundus<br>
+SIIM- Märkmete alamleht, Kalkulaator funktsioon, Kalender alamleht, Wiki fail
